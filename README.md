@@ -2,6 +2,8 @@
 
 Film Positive is a macOS app that crops film negatives and converts them to color positives on your Mac. Preview a batch, select photos, and export JPEGs.
 
+New to this? The [beginner guide](docs/GUIDE.md) walks through photographing color negatives and turning them into positives. It includes a [white image](docs/assets/white.png) you can use as a light.
+
 ## Download
 
 Get the Apple Silicon build from [GitHub Releases](https://github.com/Justinhkt/film-positive/releases). It requires macOS 14 or later. Extract the ZIP and open Film Positive.app. This beta build has not been notarized by Apple, so macOS may block first launch.
